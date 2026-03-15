@@ -1,0 +1,36 @@
+# 大模型配置
+llm:
+  # Ollama 配置
+  base_url: "http://localhost:11434/api/chat"
+  model: "qwen3.5:2b"
+  temperature: 0.1
+  max_tokens: 300
+
+# 数据路径配置
+data:
+  input_dir: "input"
+  output_dir: "output"
+
+# 流失预测配置
+churn:
+  # 预测未来月数
+  predict_months: 3
+  # 流失定义：多少天无充值视为流失
+  churn_days: 30
+  # 风险阈值
+  high_risk_threshold: 0.7
+  medium_risk_threshold: 0.3
+
+# 增量线索分析配置
+incremental:
+  # 增购定义：新增产品或增加消耗
+  min_increase_ratio: 0.2
+  # 分析时间窗口（月）
+  window_months: 3
+
+# 归因分析配置
+attribution:
+  # 同环比月份数
+  compare_months: 1
+  # 异常波动阈值
+  abnormal_threshold: 0.3

@@ -1,0 +1,12 @@
+__pycache__/
+.idea/
+.jbeval/
+.venv/
+cache/
+
+任务.txt
+数据.json
+task.md
+structure_figure.md
+data_structure.json
+架构图.png
